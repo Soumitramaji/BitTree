@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
 
 First, run the development server:
 
-```bash
+bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+or maybe [http://localhost:3001](http://localhost:3001)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+if there is a turbopack error than run
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+bash
+npm install next@canary
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+About the project
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+BitTree 🌳
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+BitTree is a modern, user-friendly “link in bio” platform built with Next.js, MongoDB, and React. It allows users to create a personalized landing page with a custom handle, profile picture, description, and multiple links — perfect for social media profiles, portfolios, or personal branding.
 
-## Deploy on Vercel
+Features -
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1.Custom Handles: Claim a unique handle for your profile.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2.Multiple Links: Add as many links as you want with custom text.
+
+3.Profile Picture & Description: Personalize your BitTree page.
+
+4.Instant Validation: Checks if a handle is already taken.
+
+5.Fast & Scalable: Built on Next.js with MongoDB for quick data storage and retrieval.
+
+Tech Stack -
+
+1.Frontend: Next.js (App Router), React, Tailwind CSS
+
+2.Backend: Next.js API Routes, MongoDB
+
+3.Deployment Ready: Can be deployed on Vercel or any Node.js hosting
+
+Example Workflow -
+
+1.Users enter a desired handle on the homepage.
+
+2.System checks if the handle is available.
+
+3.If available, users are redirected to a form to add links, a picture, and a description.
+
+4.Users can view their live BitTree profile at yourhandle.bitree.com style URL.
