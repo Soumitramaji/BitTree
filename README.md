@@ -47,15 +47,11 @@ Example Workflow -
 
 🚀 Getting Started -
 
-Follow these steps to run Bitlinks locally:
+Follow these steps to run BitTree locally:
 
 1. Clone the repository
 
 git clone (https://github.com/Soumitramaji/BitTree-Store-Link.git)
-
-run
-
-cd bitlinks
 
 2. Install dependencies
 
